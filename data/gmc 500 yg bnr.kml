@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>gmc 500 yg bnr.csv</name>
+	<visibility>0</visibility>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1155"></atom:link>
+	<Schema name="gmc 500 yg bnr" id="S_gmc_500_yg_bnr_DDDDII">
+		<SimpleField type="double" name="Latitude">
+			<displayName>&lt;b&gt;Latitude&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="Longitude">
+			<displayName>&lt;b&gt;Longitude&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="Laju_Dosis_GMC_500__µSv_h_">
+			<displayName>&lt;b&gt;Laju Dosis GMC 500 (µSv/h)&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="CPM_GMC_500">
+			<displayName>&lt;b&gt;CPM GMC 500&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="unnamed">
+			<displayName>&lt;b&gt;&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="unnamed_2">
+			<displayName>&lt;b&gt;&lt;/b&gt;</displayName>
+		</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Latitude</b></td><td>$[gmc 500 yg bnr/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[gmc 500 yg bnr/Longitude]</td></tr>
+  <tr><td><b>Laju Dosis GMC 500 (µSv/h)</b></td><td>$[gmc 500 yg bnr/Laju_Dosis_GMC_500__µSv_h_]</td></tr>
+  <tr><td><b>CPM GMC 500</b></td><td>$[gmc 500 yg bnr/CPM_GMC_500]</td></tr>
+  <tr><td><b></b></td><td>$[gmc 500 yg bnr/unnamed]</td></tr>
+  <tr><td><b></b></td><td>$[gmc 500 yg bnr/unnamed_2]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Latitude</b></td><td>$[gmc 500 yg bnr/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[gmc 500 yg bnr/Longitude]</td></tr>
+  <tr><td><b>Laju Dosis GMC 500 (µSv/h)</b></td><td>$[gmc 500 yg bnr/Laju_Dosis_GMC_500__µSv_h_]</td></tr>
+  <tr><td><b>CPM GMC 500</b></td><td>$[gmc 500 yg bnr/CPM_GMC_500]</td></tr>
+  <tr><td><b></b></td><td>$[gmc 500 yg bnr/unnamed]</td></tr>
+  <tr><td><b></b></td><td>$[gmc 500 yg bnr/unnamed_2]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>gmc 500 yg bnr</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<name>0.11 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88781</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.11</SimpleData>
+					<SimpleData name="CPM_GMC_500">16.67</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.6102,-6.887810000000007,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.11 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88787</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.11</SimpleData>
+					<SimpleData name="CPM_GMC_500">17.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61027,-6.887869999999996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.1 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88789</SimpleData>
+					<SimpleData name="Longitude">107.611</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.1</SimpleData>
+					<SimpleData name="CPM_GMC_500">16.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61089,-6.887889999999992,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.13 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88806</SimpleData>
+					<SimpleData name="Longitude">107.611</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.13</SimpleData>
+					<SimpleData name="CPM_GMC_500">19.67</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61113,-6.888059999999989,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.13 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88829</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.13</SimpleData>
+					<SimpleData name="CPM_GMC_500">20</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61033,-6.888290000000015,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.17 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88832</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.17</SimpleData>
+					<SimpleData name="CPM_GMC_500">25.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.60991,-6.888319999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.14 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.8877</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.14</SimpleData>
+					<SimpleData name="CPM_GMC_500">21.67</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.60984,-6.887699999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.13 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88879</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.13</SimpleData>
+					<SimpleData name="CPM_GMC_500">20.67</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61036,-6.888789999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.12 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88867</SimpleData>
+					<SimpleData name="Longitude">107.611</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.12</SimpleData>
+					<SimpleData name="CPM_GMC_500">18.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61083,-6.888669999999982,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.15 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88896</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.15</SimpleData>
+					<SimpleData name="CPM_GMC_500">23.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.60988,-6.888959999999996,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.14 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88899</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.14</SimpleData>
+					<SimpleData name="CPM_GMC_500">22</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61027,-6.88899,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.26 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88904</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.26</SimpleData>
+					<SimpleData name="CPM_GMC_500">39.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61048,-6.88904,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.13 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88924</SimpleData>
+					<SimpleData name="Longitude">107.611</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.13</SimpleData>
+					<SimpleData name="CPM_GMC_500">20.33</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61092,-6.889240000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.14 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88927</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.14</SimpleData>
+					<SimpleData name="CPM_GMC_500">25</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.61039,-6.889270000000005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>0.14 uSv/h</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_gmc_500_yg_bnr_DDDDII">
+					<SimpleData name="Latitude">-6.88921</SimpleData>
+					<SimpleData name="Longitude">107.61</SimpleData>
+					<SimpleData name="Laju_Dosis_GMC_500__µSv_h_">0.14</SimpleData>
+					<SimpleData name="CPM_GMC_500">21</SimpleData>
+					<SimpleData name="unnamed">0</SimpleData>
+					<SimpleData name="unnamed_2">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>107.60971,-6.889209999999997,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
